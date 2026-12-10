@@ -10,23 +10,21 @@
 - **Проект «Вдох с котом»:** `https://vdoh-s-kotom.ru/`
 - **Канал в Дзене:** `https://dzen.ru/psy.greendiz.ru`
 
-## Правила UTM-меток по площадкам
+## Правила ссылок и UTM-меток по площадкам
 
-Хвост всегда пишется латиницей в нижнем регистре; `utm_campaign` совпадает с коротким slug публикации из `plan.md` (без кириллицы и пробелов).
-
-| Площадка | Ссылки разрешены? | Шаблон UTM-хвоста |
+| Площадка | Ссылки разрешены? | Правило UTM |
 |---|---|---|
-| **Дзен** | Да | `?utm_source=dzen&utm_medium=article&utm_campaign=<slug>` |
-| **Пикабу** | Да (органично, на «Вдох с котом») | `?utm_source=pikabu&utm_medium=post&utm_campaign=<slug>` |
+| **Дзен** | Да | Всегда добавлять `?utm_source=dzen&utm_medium=article&utm_campaign=<slug>` (латиница в нижнем регистре, `slug` из `plan.md`). |
+| **Пикабу** | Да (органично, на «Вдох с котом») | **Чистая ссылка без UTM** (`https://vdoh-s-kotom.ru/`), чтобы полностью соответствовать принципу «без метрик». |
 | **B17** | **НЕТ — жёсткий запрет на всём сайте** | Не используются. Никаких ссылок (ни кликабельных, ни доменов текстом) нигде на сайте. |
 
 ### Примеры готовых ссылок
-- Дзен (на главную в статье `ryadom-s-knopkoy`):
-  `https://psy.greendiz.ru/?utm_source=dzen&utm_medium=article&utm_campaign=ryadom-s-knopkoy`
 - Дзен (на интерактивы в статье `ponyatnyy-podhod`):
   `https://psy.greendiz.ru/interactive/?utm_source=dzen&utm_medium=article&utm_campaign=ponyatnyy-podhod`
-- Пикабу (пост `vdoh-s-kotom`):
-  `https://vdoh-s-kotom.ru/?utm_source=pikabu&utm_medium=post&utm_campaign=vdoh-s-kotom`
+- Дзен (на прайс в закрепе `znakomstvo-i-formaty`):
+  `https://psy.greendiz.ru/price/?utm_source=dzen&utm_medium=article&utm_campaign=znakomstvo-i-formaty`
+- Пикабу:
+  `https://vdoh-s-kotom.ru/`
 
-## Выбор целевой страницы
+## Выбор целевой страницы (для Дзена)
 Не вести все статьи только на главную: подбирай страницу под смысл текста (интерактивы → `/interactive/`, форматы и актуальная стоимость → `/price/`, примеры работ → `/portfolio/`, живой пример практик → `vdoh-s-kotom.ru`).
