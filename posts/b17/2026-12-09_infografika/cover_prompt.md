@@ -1,0 +1,3 @@
+In the exact handcrafted minimalist textured papercraft 3D style, color palette, lighting, and warm cream background of the reference images: an isometric view of three neat layered matte cream cardstock info cards connected gently by muted sage green paper arrows, illustrating a clear step-by-step path. The cards feature clean charcoal paper text lines and one subtle cobalt blue highlighted circular node on each card, symbolizing simple visual explanations without complex jargon. Tactile uncoated paper grain, crisp layered cut-paper edges, soft warm natural directional daylight casting gentle shadows on a clean warm off-white surface. No text, no letters, no numbers, no watermarks.
+
+Aspect ratio: 16:9

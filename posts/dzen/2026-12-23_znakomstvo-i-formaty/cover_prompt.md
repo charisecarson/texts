@@ -1,0 +1,3 @@
+In the exact handcrafted minimalist textured papercraft 3D style, color palette, lighting, and warm cream background of the reference images: a single upright open cream cardstock webpage surrounded by three differently sized blank layered paper cards, a small blue folded route marker, and a sage green paper arch. An inviting well-organized toolkit for a professional practice, not a busy dashboard. Dense matte cardstock, warm cream and off-white, cobalt royal blue as the main accent, muted sage green and pale blue secondary accents. Soft natural daylight, delicate realistic shadows, plenty of negative space, minimalist isometric composition. No text, no letters, no numbers, no watermarks. Aspect ratio: 16:9.
+
+Reference images: refs/ref_1.jpg and refs/ref_2.jpg.
